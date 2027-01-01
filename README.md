@@ -129,4 +129,4 @@ Share of word edges (starts and ends) within a given distance of the reference. 
 
 ## Licence
 
-The code and the model are open source under Apache 2.0. This repository has what you need to run the aligner, but not the training code.
+The code and the model are open source under Apache 2.0.
