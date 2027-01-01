@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "arabic-aligner"
+name = "daadalign"
 version = "0.1.0"
 description = "Arabic forced aligner: find when each word of a transcript is spoken"
 readme = "README.md"
@@ -12,4 +12,4 @@ license = { text = "Apache-2.0" }
 dependencies = ["torch>=2.0", "numpy", "librosa", "soundfile", "safetensors", "huggingface_hub"]
 
 [tool.setuptools]
-packages = ["arabic_aligner"]
+packages = ["daadalign"]

@@ -40,7 +40,7 @@ Our own recording, in Egyptian Arabic mixed with English. Each word lights up at
 git clone https://github.com/Youssef-Barakat/Daad-Aligner
 cd Daad-Aligner
 pip install -r requirements.txt
-python -m arabic_aligner clip.wav transcript.txt -o clip.srt
+python -m daadalign clip.wav transcript.txt -o clip.srt
 ```
 
 Run it from inside that folder. To use it from anywhere, or without git, install it as a package instead:
@@ -56,7 +56,7 @@ Or open the notebook, [daad_aligner_inference.ipynb](daad_aligner_inference.ipyn
 From Python:
 
 ```python
-from arabic_aligner import load_aligner
+from daadalign import load_aligner
 
 aligner = load_aligner()
 for w in aligner.align("clip.wav", "النص هنا"):
