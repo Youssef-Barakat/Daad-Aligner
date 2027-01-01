@@ -8,6 +8,12 @@ A small Arabic forced aligner. Give it a recording and its transcript, and it te
 - **Tells you when it isn't sure:** doubtful words are marked, so you know where to listen.
 - **Output:** subtitles (`.srt`), Praat (`.TextGrid`), JSON or a table.
 
+## Demo
+
+<a href="demo.mp4"><img src="demo.png" width="360" alt="Play the demo video"></a>
+
+Our own recording, in Egyptian Arabic mixed with English. Each word lights up at the times the model gave, unedited.
+
 ## How it works
 
 ![Architecture: a network scores the sounds in the recording, the transcript gives the possible sounds, and the best path between them gives the word timings](architecture.png)
