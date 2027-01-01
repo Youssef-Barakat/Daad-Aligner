@@ -129,7 +129,7 @@ Share of word edges (starts and ends) within a given distance of the reference. 
 
 - **Model sizes:** Daad-Aligner 36 MB (9.0M parameters), [BFA](https://github.com/speech-industry/bournemouth-forced-aligner) 59 MB (14.8M), Daad-MFA 61 MB (not a neural network), [ctc-forced-aligner](https://github.com/MahmoudAshraf97/ctc-forced-aligner) 1.26 GB (315M).
 - **BFA** used automatic diacritics.
-- **Daad-MFA** on the studio speaker used the test's own vowelled transcripts, which helps it.
+- **Daad-MFA** on the studio speaker used the test's own vowelled transcripts.
 - No test recording was used in training.
 
 ## Limits
