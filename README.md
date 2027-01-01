@@ -37,8 +37,16 @@ Our own recording, in Egyptian Arabic mixed with English. Each word lights up at
 
 ## Use it
 ```bash
-pip install https://github.com/Youssef-Barakat/Daad-Aligner/archive/refs/heads/main.zip
+git clone https://github.com/Youssef-Barakat/Daad-Aligner
+cd Daad-Aligner
+pip install -r requirements.txt
 python -m arabic_aligner clip.wav transcript.txt -o clip.srt
+```
+
+Run it from inside that folder. To use it from anywhere, or without git, install it as a package instead:
+
+```bash
+pip install https://github.com/Youssef-Barakat/Daad-Aligner/archive/refs/heads/main.zip
 ```
 
 The model (36 MB) downloads by itself from [Hugging Face](https://huggingface.co/you25ssef/Daad-Aligner) the first time.
