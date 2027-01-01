@@ -43,12 +43,6 @@ pip install -r requirements.txt
 python -m daadalign clip.wav transcript.txt -o clip.srt
 ```
 
-Run it from inside that folder. To use it from anywhere, or without git, install it as a package instead:
-
-```bash
-pip install https://github.com/Youssef-Barakat/Daad-Aligner/archive/refs/heads/main.zip
-```
-
 The model (36 MB) downloads by itself from [Hugging Face](https://huggingface.co/you25ssef/Daad-Aligner) the first time.
 
 Or open the notebook, [daad_aligner_inference.ipynb](daad_aligner_inference.ipynb), and use your own recording.
