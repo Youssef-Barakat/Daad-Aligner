@@ -37,7 +37,7 @@ Our own recording, in Egyptian Arabic mixed with English. Each word lights up at
 
 ## Use it
 ```bash
-pip install git+https://github.com/Youssef-Barakat/Daad-Aligner
+pip install https://github.com/Youssef-Barakat/Daad-Aligner/archive/refs/heads/main.zip
 python -m arabic_aligner clip.wav transcript.txt -o clip.srt
 ```
 
