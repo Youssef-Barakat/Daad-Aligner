@@ -10,7 +10,7 @@ A small Arabic forced aligner. Give it a recording and its transcript, and it te
 
 ## Demo
 
-<a href="demo.mp4"><img src="demo.png" width="360" alt="Play the demo video"></a>
+<a href="https://huggingface.co/you25ssef/Daad-Aligner#demo"><img src="demo.png" width="360" alt="Play the demo video on Hugging Face"></a>
 
 Our own recording, in Egyptian Arabic mixed with English. Each word lights up at the times the model gave, unedited.
 
